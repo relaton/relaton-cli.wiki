@@ -26,6 +26,7 @@ These are not impacted by the refactoring described
 * nistbib and relaton-bib need to be updated to reflect the current relaton interface (bibitem output, reference id as attribute, status/stage, status/substage elements AK: https://github.com/metanorma/nistbib/issues/14 (priority)
 * support "short syntax identifiers" when searching pages to screenscrape in nistbib; include stage information for drafts in screenscraped pages in NIST AK: https://github.com/metanorma/nistbib/issues/12
 * retrieve "NIST Framework for Improving Critical Infrastructure Cybersecurity Version 1.1" in nistbib, as title search if necessary AK: https://github.com/metanorma/nistbib/issues/11
+* deal with both YYYYMM and YYYYMMDD dates in relaton https://github.com/metanorma/iso-bib-item/issues/9
 * integrate ietfbib into metanorma-ietf https://github.com/metanorma/ietfbib/issues/3
 ** Add modelling for website vs web medium in relaton, improving on early ISO 690 modelling: NN https://github.com/metanorma/relaton-models/issues/14
 ** gap analysis of relaton against MODS (NISO, MARC): NN https://github.com/metanorma/relaton-models/issues/18
@@ -51,3 +52,4 @@ This work takes priority over all current Relaton work. However, it is staged; k
 ** Given YAML model of Relaton, JSON Model of Relaton can follow: NN https://github.com/metanorma/relaton-models/issues/9 (ticket requires JSON-LD, but that is likely overkill)
 ** Map Relaton to RIS https://github.com/metanorma/relaton/issues/38 BibTex https://github.com/metanorma/relaton/issues/37 https://github.com/metanorma/relaton/issues/32 Endnote https://github.com/metanorma/relaton/issues/36, and generate code to transform to and from them (grrrrrrrr....)
 ** Create ogcbib gem https://github.com/metanorma/relaton/issues/24
+** Use cached Relaton XML to service ad hoc document requests that can't be screenscraped, like for ISO/IEC DIR 1: https://github.com/metanorma/isobib/issues/35, CN(GB-T 1.1): https://github.com/metanorma/gbbib/issues/16
