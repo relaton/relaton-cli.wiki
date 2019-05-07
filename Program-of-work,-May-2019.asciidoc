@@ -38,6 +38,7 @@ This work takes priority over all current Relaton work. However, it is staged; k
 * Nick
 ** Refactor Relaton database code from metanorma-standoc to relaton: https://github.com/metanorma/metanorma-standoc/issues/62
 ** The Relaton data model needs to be refactored, to ensure bibitem is generic, and bibdata is straightforwardly a superset of bibitem, with any additions isolated to a single container if possible: https://github.com/metanorma/relaton/issues/39 https://github.com/metanorma/relaton/issues/35
+** Do the extensive changes to the metanorma stack that these changes to bibdata will entail.
 * Andrej
 ** Relaton must be able to output either bibdata or bibitem records on request (mentioned in https://github.com/metanorma/relaton/issues/39)
 ** relaton-bib must encode a generic, bibitem model of metadata
