@@ -4,7 +4,7 @@ This page expands on https://github.com/metanorma/relaton/issues/34, as a statem
 
 == Current State
 
-* Relaton gems (isobib, gbbib, itubib, nistbib, ietfbib, iecbib) screenscape online standards bibliographies, and generate Relaton XML equivalents
+* Relaton gems (isobib, gbbib, itubib, nistbib, ietfbib, iecbib) retrieves online standards bibliographies, and generate Relaton XML equivalents
 * Relaton proper issues these XML equivalents on request, invoked by standards class and standards identifier. Its current use is to populate bibliographies of Metanorma documents.
 * Relaton-cli performs a range of functions related to Relaton XML through a command line interface. This includes mapping between Relaton XML, Relaton YAML, and HTML, and generating a metadata index of Metanorma documents via their Relaton XML descriptions.
 
