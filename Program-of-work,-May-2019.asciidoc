@@ -50,4 +50,4 @@ This work takes priority over all current Relaton work. However, it is staged; k
 ** Given YAML model of Relaton, JSON Model of Relaton can follow: NN https://github.com/metanorma/relaton-models/issues/9 (ticket requires JSON-LD, but that is likely overkill) ✍
 ** Map Relaton to RIS https://github.com/metanorma/relaton/issues/38 BibTex https://github.com/metanorma/relaton/issues/37 https://github.com/metanorma/relaton/issues/32 Endnote https://github.com/metanorma/relaton/issues/36, and generate code to transform to and from them (grrrrrrrr....) ✍
 ** Create ogcbib gem https://github.com/metanorma/relaton/issues/24 ✍
-** Use cached Relaton XML to service ad hoc document requests that can't be screenscraped, like for ISO/IEC DIR 1: https://github.com/metanorma/isobib/issues/35, CN(GB-T 1.1): https://github.com/metanorma/gbbib/issues/16 ✍
+** Use cached Relaton YAML or XML to service ad hoc document requests that can't be retrieved (https://github.com/relaton/relaton/issues/57), like for ISO/IEC DIR 1: https://github.com/metanorma/isobib/issues/35, CN(GB-T 1.1): https://github.com/metanorma/gbbib/issues/16 ✍
